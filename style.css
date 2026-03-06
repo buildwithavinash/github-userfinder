@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    padding: 24px;
+    width: 100%;
+    background-color: rgb(237, 236, 236);
+}
+
+.app {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    gap: 24px;
+}
+.card {
+    border: 1px solid #979797;
+    padding: 8px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.img__container {
+    aspect-ratio: 1/1;
+    height: 60px;
+    border: 1px solid black;
+    border-radius: 50%;
+    overflow: hidden;
+    padding: 2px;
+    margin-bottom: 12px;
+}
+
+.img__container img {
+    height: 100%;
+    width: 100%;
+    object-fit:cover;
+}
+
+.username {
+    color: gray;
+    font-size: .9rem;
+    margin-bottom: 4px;
+}
+
+.name {
+    font-size: 1.4rem;
+}
+
+.location {
+    font-size: .9rem;
+    color: grey;
+    margin-bottom: 6px;
+}
+
+.bio {
+    color: #1d1d1d;
+    text-align: center;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    padding: 4px;
+    margin-bottom: 12px;
+}
+
+a {
+    text-decoration: none;
+    color: gray;
+}
+
+form input {
+padding: 8px 12px;
+outline: none;
+border: 1px solid rgb(177, 177, 177);
+border-radius: 8px;
+transition: all 0.3s ease;
+}
+
+form input:focus {
+    border: 1px solid greenyellow;
+}
+form button {
+    padding: 8px 12px;
+    outline: none;
+    border: 1px solid rgb(145, 145, 145);
+    border-radius: 8px;
+    background-color: greenyellow;
+    cursor: pointer;
+}
+
+h1 {
+    color: #1d1d1d;
+}
